@@ -171,15 +171,16 @@ To fix this, you have to make your browser trust the certificate.
 
 Chromium based browsers will look at root certificates of Windows to determine whether a certificate is valid.
 To add selfsigned.crt to your trusted root certificates:
-	- Double click selfsigned.crt
-	- Click **Install Certificate**
-	- Select **Local Machine** and click **Next**
-	- Accept the admin prompt from windows
-	- Select **Place all certificates in the following store** and click **Browse**
-	- Select **Trusted Root Certification Authorities** and click **Ok**
-	- Click **Next**
-	- Click **Finish**
-	- If you have already visited the page, you may need to restart your browser.
+
+- Double click selfsigned.crt
+- Click **Install Certificate**
+- Select **Local Machine** and click **Next**
+- Accept the admin prompt from windows
+- Select **Place all certificates in the following store** and click **Browse**
+- Select **Trusted Root Certification Authorities** and click **Ok**
+- Click **Next**
+- Click **Finish**
+- If you have already visited the page, you may need to restart your browser.
 
 Firefox doesn't automatically trust system certificates unfortunately.
 But so far it seems like dismissing the security warning on ${projectUrl || "https pages"}
